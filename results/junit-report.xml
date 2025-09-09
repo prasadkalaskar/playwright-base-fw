@@ -1,0 +1,78 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="50.552423000000005">
+<testsuite name="tests\testcases\mySampleTest.test.ts" timestamp="2025-09-09T20:31:19.706Z" hostname="" tests="1" failures="0" skipped="0" time="47.277" errors="0">
+<testcase name="@smoke @hypotheken › Navigate to Hypotheken section from homepage" classname="tests\testcases\mySampleTest.test.ts" time="47.277">
+<system-out>
+<![CDATA[🧪 STEP: 🔄 Attempting Click on Accept cookies button on homepage
+Click on Accept cookies button on homepage
+🧪 STEP: 🔄 Attempting Click on Main navigation menu to Hypotheken
+Click on Main navigation menu to Hypotheken
+🧪 STEP: 🔄 Attempting Click on Eerste huis kopen link
+Click on Eerste huis kopen link
+🧪 STEP: 🔄 Attempting Click on Wat is een hypotheek link
+Click on Wat is een hypotheek link
+🧪 STEP: 🔄 Attempting Click on Primary Bereken Je Hypotheek Button
+Click on Primary Bereken Je Hypotheek Button
+🧪 STEP: 🔄 Attempting Click on Textbox for partner inkomen
+Click on Textbox for partner inkomen
+🧪 STEP: 🔄 Attempting Click on Button to calculate hypotheek
+Click on Button to calculate hypotheek
+🧪 STEP: 🔄 Attempting Click on Radio button for Ja
+Click on Radio button for Ja
+🧪 STEP: 🔄 Attempting SetText on Textbox for age
+SetText on Textbox for age
+🧪 STEP: 🔄 Attempting Click on Button to proceed to next step
+Click on Button to proceed to next step
+🧪 STEP: 🔄 Attempting Click on Radio button for Loondienst (employment)
+Click on Radio button for Loondienst (employment)
+🧪 STEP: 🔄 Attempting Click on Button to proceed to next step
+Click on Button to proceed to next step
+🧪 STEP: 🔄 Attempting Click on Radio button for Nee
+Click on Radio button for Nee
+🧪 STEP: 🔄 Attempting Click on Button to proceed to next step
+Click on Button to proceed to next step
+🧪 STEP: 🔄 Attempting AssertTextEquals on Final max hypotheek amount
+AssertTextEquals on Final max hypotheek amount
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="tests\testcases\mySampleTestDetailed.test.ts" timestamp="2025-09-09T20:31:19.706Z" hostname="" tests="1" failures="0" skipped="0" time="45.514" errors="0">
+<testcase name="@smoke Hypotheken Journey › Navigate to Hypotheken section from homepage @smoke" classname="tests\testcases\mySampleTestDetailed.test.ts" time="45.514">
+<system-out>
+<![CDATA[🧪 STEP: ▶ STARTING TEST: TC_0_1757449885130 | Navigate to Hypotheken section from homepage @smoke
+🧪 STEP: 🔄 Attempting Click on Accept cookies button on homepage
+Click on Accept cookies button on homepage
+🧪 STEP: 🔄 Attempting Click on Main navigation menu to Hypotheken
+Click on Main navigation menu to Hypotheken
+🧪 STEP: 🔄 Attempting Click on Eerste huis kopen link
+Click on Eerste huis kopen link
+🧪 STEP: 🔄 Attempting Click on Wat is een hypotheek link
+Click on Wat is een hypotheek link
+🧪 STEP: 🔄 Attempting Click on Primary Bereken Je Hypotheek Button
+Click on Primary Bereken Je Hypotheek Button
+🧪 STEP: 🔄 Attempting Click on Textbox for partner inkomen
+Click on Textbox for partner inkomen
+🧪 STEP: 🔄 Attempting Click on Button to calculate hypotheek
+Click on Button to calculate hypotheek
+🧪 STEP: 🔄 Attempting Click on Radio button for Ja
+Click on Radio button for Ja
+🧪 STEP: 🔄 Attempting SetText on Textbox for age
+SetText on Textbox for age
+🧪 STEP: 🔄 Attempting Click on Button to proceed to next step
+Click on Button to proceed to next step
+🧪 STEP: 🔄 Attempting Click on Radio button for Loondienst (employment)
+Click on Radio button for Loondienst (employment)
+🧪 STEP: 🔄 Attempting Click on Button to proceed to next step
+Click on Button to proceed to next step
+🧪 STEP: 🔄 Attempting Click on Radio button for Nee
+Click on Radio button for Nee
+🧪 STEP: 🔄 Attempting Click on Button to proceed to next step
+Click on Button to proceed to next step
+🧪 STEP: 🔄 Attempting AssertTextEquals on Final max hypotheek amount
+AssertTextEquals on Final max hypotheek amount
+🧪 STEP: ✅ PASSED: TC_0_1757449885130
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

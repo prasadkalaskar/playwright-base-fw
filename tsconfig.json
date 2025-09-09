@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",            // base is basefwfull/
+    "paths": {
+      "base-fw": ["src"]       // maps base-fw → ./src/
+    }
+  },
+  "include": [
+    "src/**/*",
+    "tests/**/*"
+  ]
+}

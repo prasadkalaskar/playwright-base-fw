@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Playwright reports and results
+playwright-report/
+results/
+test-results/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+*.log
+
+# Env files
+.env
+.env.local
+
+# Trace/videos/screenshots
+*.zip
+*.mp4
+*.webm
+*.png
+*.trace
